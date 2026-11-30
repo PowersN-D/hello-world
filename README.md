@@ -1,2 +1,2 @@
 # hello-world
-This repository is for learning Github
+I am Nathan Powers a student at Ball State University.
